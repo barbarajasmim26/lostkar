@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AccountUserOption>
+	<Version Value="1.006000"/>
+	<DataInfo Type="14" Index="0"/>
+	<UISkillBookData>
+		<SkillBookOption>
+			<ListGroupItem>
+				<CharacterName>Name_$296C4</CharacterName>
+				<NewActiveSkillList/>
+				<NewSpecialSkillList/>
+				<NewIdentitySkillList/>
+				<ShowEffect>1</ShowEffect>
+				<RecommendationGuide>1</RecommendationGuide>
+			</ListGroupItem>
+			<ListGroupItem>
+				<CharacterName>Name_Littleponnyxx</CharacterName>
+				<NewActiveSkillList/>
+				<NewSpecialSkillList/>
+				<NewIdentitySkillList/>
+				<ShowEffect>1</ShowEffect>
+				<RecommendationGuide>1</RecommendationGuide>
+			</ListGroupItem>
+		</SkillBookOption>
+	</UISkillBookData>
+	<UIBuddyData>
+		<BuddyRecentOption>
+			<ListGroupItem>
+				<CharacterName>$296C4</CharacterName>
+			</ListGroupItem>
+			<ListGroupItem>
+				<CharacterName>Littleponnyxx</CharacterName>
+			</ListGroupItem>
+		</BuddyRecentOption>
+		<BuddyRequestOption>
+			<ListGroupItem>
+				<CharacterName>Name_$296C4</CharacterName>
+				<BuddyNames/>
+			</ListGroupItem>
+			<ListGroupItem>
+				<CharacterName>Name_Littleponnyxx</CharacterName>
+				<BuddyNames/>
+			</ListGroupItem>
+		</BuddyRequestOption>
+	</UIBuddyData>
+	<UISocialData>
+		<SocialOption>
+			<ListGroupItem>
+				<CharacterName>Name_$296C4</CharacterName>
+				<NewSocialList/>
+			</ListGroupItem>
+			<ListGroupItem>
+				<CharacterName>Name_Littleponnyxx</CharacterName>
+				<NewSocialList/>
+			</ListGroupItem>
+		</SocialOption>
+		<bShowSocialActionWheelSetting>1</bShowSocialActionWheelSetting>
+	</UISocialData>
+	<UIGuildData/>
+	<MinimapOption>
+		<Zoom>100.000000</Zoom>
+		<Opacity>0.500000</Opacity>
+		<ExpandedMinimapMoveX>-53.149994</ExpandedMinimapMoveX>
+		<ExpandedMinimapMoveY>34.000000</ExpandedMinimapMoveY>
+	</MinimapOption>
+	<UILifeSkill>
+		<OpenedGuide Length="8">
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+			<ListItem>0</ListItem>
+		</OpenedGuide>
+		<SelectedProfession>1</SelectedProfession>
+	</UILifeSkill>
+	<UIQuickMenu/>
+	<UIItemDictionary/>
+	<UIMileStoneData/>
+	<UICashShopData/>
+	<UICashShopDressroomSchedule>
+		<SaveCashShopDressroomScheduleKey>60780</SaveCashShopDressroomScheduleKey>
+	</UICashShopDressroomSchedule>
+	<UICashShopCategory/>
+	<UIAvatarStashData>
+		<SaveAvatarStashAlignIndex>0</SaveAvatarStashAlignIndex>
+		<SaveAvatarStashbOnlyShowEquipableAvatarCheckd>0</SaveAvatarStashbOnlyShowEquipableAvatarCheckd>
+	</UIAvatarStashData>
+	<UIAvatarBookData>
+		<SaveDetailFilterFlags>0</SaveDetailFilterFlags>
+		<SaveSortType>0</SaveSortType>
+		<ShowGuideDialog>1</ShowGuideDialog>
+	</UIAvatarBookData>
+	<EventTokenListData>
+		<SaveEventTokenListListFoldState>0</SaveEventTokenListListFoldState>
+		<SaveEventTokenListLastStartTimeEventTokenCount>0</SaveEventTokenListLastStartTimeEventTokenCount>
+		<SaveEventTokenListLastEventStartTime/>
+	</EventTokenListData>
+	<OutgameData>
+		<SaveJSSGuideUICheckdSkipToday>0</SaveJSSGuideUICheckdSkipToday>
+		<SaveJSSGuideUILastShowTime/>
+	</OutgameData>
+	<UIPracticeData>
+		<HighlightSkillBookBtn>1</HighlightSkillBookBtn>
+	</UIPracticeData>
+	<UIAnchorMode/>
+	<UIAnchorModeCrewCategory>
+		<CrewCategory>0</CrewCategory>
+	</UIAnchorModeCrewCategory>
+	<UIShopMyClass>
+		<MyClassCheck>1</MyClassCheck>
+		<MyLevelCheck>1</MyLevelCheck>
+	</UIShopMyClass>
+	<UIBarterMyClass>
+		<MyClassCheck>1</MyClassCheck>
+		<MyLevelCheck>1</MyLevelCheck>
+		<BuyableChecked>0</BuyableChecked>
+	</UIBarterMyClass>
+	<UIRollBookData>
+		<RollBookOption>
+			<ListGroupItem>
+				<WorldId>1</WorldId>
+				<OtherShowEffectDay Day="212">1</OtherShowEffectDay>
+				<LatestAttendanceDay>2026-5-29 6:0:0:0</LatestAttendanceDay>
+			</ListGroupItem>
+		</RollBookOption>
+	</UIRollBookData>
+	<GuildResearchNewMark/>
+	<GuildSkillNewMark/>
+	<EventMissionNewMarkData/>
+	<UIShipAvatarData/>
+	<SystemOptionData/>
+	<TownWarehouseOptionData>
+		<HighlightTownWarehouseTab>0</HighlightTownWarehouseTab>
+	</TownWarehouseOptionData>
+	<SelfieModeOption>
+		<Visible_PlayerOption>0</Visible_PlayerOption>
+		<Visible_NPC_Townsfolk>1</Visible_NPC_Townsfolk>
+		<Visible_NPC_Monster>1</Visible_NPC_Monster>
+		<Visible_Pet_LocalPlayer>1</Visible_Pet_LocalPlayer>
+		<Visible_Pet_OtherPlayer>1</Visible_Pet_OtherPlayer>
+		<Visible_NameTag_LocalPlayer>1</Visible_NameTag_LocalPlayer>
+		<Visible_NameTag_OtherPlayer>1</Visible_NameTag_OtherPlayer>
+		<Visible_NameTag_NPC>1</Visible_NameTag_NPC>
+		<FOVType>0</FOVType>
+		<WaterMarkType>0</WaterMarkType>
+		<Start_Close_SettingUI>0</Start_Close_SettingUI>
+		<Eyelay_Type>0</Eyelay_Type>
+		<UseShareTintInfo>0</UseShareTintInfo>
+		<UseShareStyleSetting>0</UseShareStyleSetting>
+		<Finish_StyleBook_Highlight>0</Finish_StyleBook_Highlight>
+	</SelfieModeOption>
+	<TownInfoOption>
+		<ArrivalTradeId>0</ArrivalTradeId>
+		<TownEnterDateTime/>
+		<TownGuestBookUIOpenDateTime/>
+		<TownGuestBookAlarmUpdateTime/>
+		<MannequinAlign>0</MannequinAlign>
+	</TownInfoOption>
+	<TownMusicOption>
+		<BookMark>0</BookMark>
+		<BgmHudPosX>1166.900024</BgmHudPosX>
+		<BgmHudPosY>4.900000</BgmHudPosY>
+		<JukeboxUICloseTime/>
+		<AlbumVisible>1</AlbumVisible>
+		<m_bOnlyActiveTownMusic>0</m_bOnlyActiveTownMusic>
+	</TownMusicOption>
+	<TownNpcDressRoomOption>
+		<ShowOwnDress>0</ShowOwnDress>
+	</TownNpcDressRoomOption>
+	<TownDispatchOption>
+		<AllShipRepairCheck>0</AllShipRepairCheck>
+	</TownDispatchOption>
+	<TownPetFarmOption>
+		<IncludeMaxDesirePet>0</IncludeMaxDesirePet>
+	</TownPetFarmOption>
+	<TownItemAssemblyOption>
+		<ShowOnlyBookmark>0</ShowOnlyBookmark>
+		<ShowOnlyAssemblyAvailable>1</ShowOnlyAssemblyAvailable>
+	</TownItemAssemblyOption>
+	<VehicleOption>
+		<CheckBookmark>1</CheckBookmark>
+	</VehicleOption>
+	<EventGuideLockTime/>
+	<PCOptions>
+		<ListGroupItem>
+			<CharacterName>Name_Littleponnyxx</CharacterName>
+			<CharacterNumber>PCID_200000078639244</CharacterNumber>
+			<Music>
+				<ReturnAreaName/>
+				<BookMarkCheck>0</BookMarkCheck>
+				<ShowHaveMusic>0</ShowHaveMusic>
+			</Music>
+			<Social>
+				<BookMarkCheck>0</BookMarkCheck>
+			</Social>
+			<GameData>
+				<LastNormalGuardianRaidId>0</LastNormalGuardianRaidId>
+				<LastChallengeGuardianRaidId>0</LastChallengeGuardianRaidId>
+				<LastEpicGateZoneInfo>0</LastEpicGateZoneInfo>
+				<LastEventEpicGateZoneInfo>0</LastEventEpicGateZoneInfo>
+				<LastEpicGateCommanderZoneInfo>0</LastEpicGateCommanderZoneInfo>
+				<LastEpicGateZoneLevelLowRankType>0</LastEpicGateZoneLevelLowRankType>
+				<LastEpicGateAbyssRaidZoneInfo>0</LastEpicGateAbyssRaidZoneInfo>
+				<LastEpicGateKazerothZoneInfo>0</LastEpicGateKazerothZoneInfo>
+				<LastEpicGateShadowsRaidZoneInfo>0</LastEpicGateShadowsRaidZoneInfo>
+				<LastAssaultRaidEpicGateZoneInfo>0</LastAssaultRaidEpicGateZoneInfo>
+				<LastAssaultRaidDungeonZoneInfo>0</LastAssaultRaidDungeonZoneInfo>
+			</GameData>
+			<CurrencyData>
+				<ExpandedCategory/>
+			</CurrencyData>
+			<TokenItemData>
+				<FoldedCategory/>
+				<CheckedOwnedItem>0</CheckedOwnedItem>
+			</TokenItemData>
+			<UIQuickMenu>
+				<QuickMenuNewIconList Length="1">
+					<ListItem>53</ListItem>
+				</QuickMenuNewIconList>
+			</UIQuickMenu>
+			<UIOption>
+				<ChatOption Tag="ChatDefaultUIAlpha">75.000000</ChatOption>
+				<ChatOption Tag="ChatDefaultFontSize">13.000000</ChatOption>
+				<ChatOption Tag="FriendLogin">1.000000</ChatOption>
+				<ChatOption Tag="FriendLogout">1.000000</ChatOption>
+				<ChatOption Tag="GuildLogin">1.000000</ChatOption>
+				<ChatOption Tag="GuildLogout">1.000000</ChatOption>
+				<ChatOption Tag="RequestTrade">0.000000</ChatOption>
+				<ChatOption Tag="RequestGuild">0.000000</ChatOption>
+				<ChatOption Tag="RequestFriend">0.000000</ChatOption>
+				<ChatOption Tag="RequestDuel">0.000000</ChatOption>
+				<ChatOption Tag="RequestParty">0.000000</ChatOption>
+				<ChatOption Tag="RequestKeepParty">0.000000</ChatOption>
+				<ChatOption Tag="ChatTimeShow">1.000000</ChatOption>
+				<ChatOption Tag="RequestInstrument">0.000000</ChatOption>
+				<ChatOption Tag="RequestTownInvite">0.000000</ChatOption>
+				<ChatFilterColor Tag="EFChatUIFilter_Normal">0xFFFFFF</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Party">0x5FD4F2</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Local">0xFDEBA3</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Social">0xFA7FA5</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Whisper">0xE69CFF</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Guild">0x90EA6B</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_System_Infomation">0xFFEC50</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_System_Warning">0xF84A4A</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Troop">0xFFA200</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_ColosseumRoom">0xFFB9A2</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Battle">0x0DFFB5</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Contents">0xD4FF88</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Gain_Self">0xFFEF69</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_GuildGroup">0xFFB9A2</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Landowner">0xBF9EF6</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Growth">0xFFEF69</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_QuestTalk">0x8487FF</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_NewbieChat">0xF4FF7A</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_OpenChat_Slot_1">0xEEC034</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_OpenChat_Slot_2">0xEEC034</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_OpenChat_Slot_3">0xEEC034</ChatFilterColor>
+				<ChatOptionVersion>-1</ChatOptionVersion>
+				<ChatUILock>0</ChatUILock>
+				<ChatMinimize>0</ChatMinimize>
+				<CalendarDisableAutoShow>0</CalendarDisableAutoShow>
+				<CalendarUIPopupTime>2026-5-29 6:0:0:0</CalendarUIPopupTime>
+				<CharacterInfoGemSortIndex>0</CharacterInfoGemSortIndex>
+				<EstherBindButtonHighlightStatus>0</EstherBindButtonHighlightStatus>
+				<SkillBookEquipFirstSort>0</SkillBookEquipFirstSort>
+				<DF>1</DF>
+				<BarterFilter>1</BarterFilter>
+				<BarterLeftCheck>0</BarterLeftCheck>
+				<BarterBuyableCheck>0</BarterBuyableCheck>
+				<GuildDirectShopFilter>1</GuildDirectShopFilter>
+				<GuildDirectShopLeftCheck>0</GuildDirectShopLeftCheck>
+				<GuildDirectShopBuyableCheck>0</GuildDirectShopBuyableCheck>
+				<CharacterinfoElixirHighlight>1</CharacterinfoElixirHighlight>
+				<CharacterinfoWeaponHighlight>0</CharacterinfoWeaponHighlight>
+				<SelectAddonEquipFirstSort>1</SelectAddonEquipFirstSort>
+			</UIOption>
+			<UITutorialData>
+				<ActivateTutorial>0</ActivateTutorial>
+				<ActivateTutorialRepeatCount>0</ActivateTutorialRepeatCount>
+				<FinishedTutorial>0,60900,61100,60200,60300,62000,60500,60600,65100,61700,60700,61300,62100,65000,60400,61500,1035900,1036000,70100,70200,71100,71500,71200,1200900,71800,71700,1007800,1250300,1006100,1008000,1200200,1008100,71600,1000300,1912100,1912200,1250400,1031500,1031600,</FinishedTutorial>
+			</UITutorialData>
+			<VoiceChat>
+				<HudU>0.000000</HudU>
+				<HudV>0.000000</HudV>
+			</VoiceChat>
+			<UIBattleFieldRewardLockTime/>
+			<BattleFieldTroopSimpleSymbol>1</BattleFieldTroopSimpleSymbol>
+			<ForceSendBattleRoomCapture>1</ForceSendBattleRoomCapture>
+			<SkipContinentGuideCheck>0</SkipContinentGuideCheck>
+			<ShowWarBoardOtherContents>1</ShowWarBoardOtherContents>
+			<TrinityElysionAutoRestart>0</TrinityElysionAutoRestart>
+			<Transcendence>
+				<LastSelectedLevelList Length="6">
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+				</LastSelectedLevelList>
+			</Transcendence>
+			<BreakThroughBuff>
+				<ModeType>0</ModeType>
+				<EnableDrag>0</EnableDrag>
+				<PosX>0.000000</PosX>
+				<PosY>0.000000</PosY>
+			</BreakThroughBuff>
+			<PCReverseRuin>
+				<RecoveryRedDot>0</RecoveryRedDot>
+				<RestRedDot>0</RestRedDot>
+			</PCReverseRuin>
+			<RuneUILayoutGroupType>0</RuneUILayoutGroupType>
+		</ListGroupItem>
+		<ListGroupItem>
+			<CharacterName/>
+			<CharacterNumber/>
+			<Music>
+				<ReturnAreaName/>
+				<BookMarkCheck>0</BookMarkCheck>
+				<ShowHaveMusic>0</ShowHaveMusic>
+			</Music>
+			<Social>
+				<BookMarkCheck>0</BookMarkCheck>
+			</Social>
+			<GameData>
+				<LastNormalGuardianRaidId>0</LastNormalGuardianRaidId>
+				<LastChallengeGuardianRaidId>0</LastChallengeGuardianRaidId>
+				<LastEpicGateZoneInfo>0</LastEpicGateZoneInfo>
+				<LastEventEpicGateZoneInfo>0</LastEventEpicGateZoneInfo>
+				<LastEpicGateCommanderZoneInfo>0</LastEpicGateCommanderZoneInfo>
+				<LastEpicGateZoneLevelLowRankType>0</LastEpicGateZoneLevelLowRankType>
+				<LastEpicGateAbyssRaidZoneInfo>0</LastEpicGateAbyssRaidZoneInfo>
+				<LastEpicGateKazerothZoneInfo>0</LastEpicGateKazerothZoneInfo>
+				<LastEpicGateShadowsRaidZoneInfo>0</LastEpicGateShadowsRaidZoneInfo>
+				<LastAssaultRaidEpicGateZoneInfo>0</LastAssaultRaidEpicGateZoneInfo>
+				<LastAssaultRaidDungeonZoneInfo>0</LastAssaultRaidDungeonZoneInfo>
+			</GameData>
+			<CurrencyData>
+				<ExpandedCategory/>
+			</CurrencyData>
+			<TokenItemData>
+				<FoldedCategory/>
+				<CheckedOwnedItem>0</CheckedOwnedItem>
+			</TokenItemData>
+			<UIQuickMenu/>
+			<UIOption>
+				<ChatOption Tag="ChatDefaultUIAlpha">75.000000</ChatOption>
+				<ChatOption Tag="ChatDefaultFontSize">13.000000</ChatOption>
+				<ChatOption Tag="FriendLogin">1.000000</ChatOption>
+				<ChatOption Tag="FriendLogout">1.000000</ChatOption>
+				<ChatOption Tag="GuildLogin">1.000000</ChatOption>
+				<ChatOption Tag="GuildLogout">1.000000</ChatOption>
+				<ChatOption Tag="RequestTrade">0.000000</ChatOption>
+				<ChatOption Tag="RequestGuild">0.000000</ChatOption>
+				<ChatOption Tag="RequestFriend">0.000000</ChatOption>
+				<ChatOption Tag="RequestDuel">0.000000</ChatOption>
+				<ChatOption Tag="RequestParty">0.000000</ChatOption>
+				<ChatOption Tag="RequestKeepParty">0.000000</ChatOption>
+				<ChatOption Tag="ChatTimeShow">1.000000</ChatOption>
+				<ChatOption Tag="RequestInstrument">0.000000</ChatOption>
+				<ChatOption Tag="RequestTownInvite">0.000000</ChatOption>
+				<ChatFilterColor Tag="EFChatUIFilter_Normal">0xFFFFFF</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Party">0x5FD4F2</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Local">0xFDEBA3</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Social">0xFA7FA5</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Whisper">0xE69CFF</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Guild">0x90EA6B</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_System_Infomation">0xFFEC50</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_System_Warning">0xF84A4A</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Troop">0xFFA200</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_ColosseumRoom">0xFFB9A2</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Battle">0x0DFFB5</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Contents">0xD4FF88</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Gain_Self">0xFFEF69</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_GuildGroup">0xFFB9A2</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Landowner">0xBF9EF6</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_Growth">0xFFEF69</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_QuestTalk">0x8487FF</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_NewbieChat">0xF4FF7A</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_OpenChat_Slot_1">0xEEC034</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_OpenChat_Slot_2">0xEEC034</ChatFilterColor>
+				<ChatFilterColor Tag="EFChatUIFilter_OpenChat_Slot_3">0xEEC034</ChatFilterColor>
+				<ChatOptionVersion>-1</ChatOptionVersion>
+				<ChatUILock>0</ChatUILock>
+				<ChatMinimize>0</ChatMinimize>
+				<CalendarDisableAutoShow>0</CalendarDisableAutoShow>
+				<CalendarUIPopupTime>2026-5-29 6:0:0:0</CalendarUIPopupTime>
+				<CharacterInfoGemSortIndex>0</CharacterInfoGemSortIndex>
+				<EstherBindButtonHighlightStatus>0</EstherBindButtonHighlightStatus>
+				<SkillBookEquipFirstSort>0</SkillBookEquipFirstSort>
+				<DF>1</DF>
+				<BarterFilter>1</BarterFilter>
+				<BarterLeftCheck>0</BarterLeftCheck>
+				<BarterBuyableCheck>0</BarterBuyableCheck>
+				<GuildDirectShopFilter>1</GuildDirectShopFilter>
+				<GuildDirectShopLeftCheck>0</GuildDirectShopLeftCheck>
+				<GuildDirectShopBuyableCheck>0</GuildDirectShopBuyableCheck>
+				<CharacterinfoElixirHighlight>1</CharacterinfoElixirHighlight>
+				<CharacterinfoWeaponHighlight>0</CharacterinfoWeaponHighlight>
+				<SelectAddonEquipFirstSort>1</SelectAddonEquipFirstSort>
+			</UIOption>
+			<UITutorialData>
+				<ActivateTutorial>0</ActivateTutorial>
+				<ActivateTutorialRepeatCount>0</ActivateTutorialRepeatCount>
+				<FinishedTutorial> </FinishedTutorial>
+			</UITutorialData>
+			<VoiceChat>
+				<HudU>0.000000</HudU>
+				<HudV>0.000000</HudV>
+			</VoiceChat>
+			<UIBattleFieldRewardLockTime/>
+			<BattleFieldTroopSimpleSymbol>1</BattleFieldTroopSimpleSymbol>
+			<ForceSendBattleRoomCapture>0</ForceSendBattleRoomCapture>
+			<SkipContinentGuideCheck>0</SkipContinentGuideCheck>
+			<ShowWarBoardOtherContents>1</ShowWarBoardOtherContents>
+			<TrinityElysionAutoRestart>0</TrinityElysionAutoRestart>
+			<Transcendence>
+				<LastSelectedLevelList Length="6">
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+					<ListItem>0</ListItem>
+				</LastSelectedLevelList>
+			</Transcendence>
+			<BreakThroughBuff>
+				<ModeType>0</ModeType>
+				<EnableDrag>0</EnableDrag>
+				<PosX>0.000000</PosX>
+				<PosY>0.000000</PosY>
+			</BreakThroughBuff>
+			<PCReverseRuin>
+				<RecoveryRedDot>0</RecoveryRedDot>
+				<RestRedDot>0</RestRedDot>
+			</PCReverseRuin>
+			<RuneUILayoutGroupType>0</RuneUILayoutGroupType>
+		</ListGroupItem>
+	</PCOptions>
+	<WorldOptions>
+		<ListGroupItem>
+			<WorldId>1</WorldId>
+			<Honor>
+				<NewHonorPREFIXList/>
+				<NewHonorPOSTFIXList/>
+				<NewHonorCOMPOUNDList/>
+			</Honor>
+			<UIQuickMenu>
+				<QuickMenuNewIconList Length="1">
+					<ListItem>16</ListItem>
+				</QuickMenuNewIconList>
+			</UIQuickMenu>
+			<OpenChat>
+				<Slider>100</Slider>
+				<NoticePosLock>1</NoticePosLock>
+				<RoomPosX>-1.000000</RoomPosX>
+				<RoomPosY>-1.000000</RoomPosY>
+				<RoomSizeX>398.000000</RoomSizeX>
+				<RoomSizeY>485.000000</RoomSizeY>
+				<TownRoomPosX>-1.000000</TownRoomPosX>
+				<TownRoomPosY>-1.000000</TownRoomPosY>
+				<TownRoomSizeX>398.000000</TownRoomSizeX>
+				<TownRoomSizeY>485.000000</TownRoomSizeY>
+				<NoticePosX>-1.000000</NoticePosX>
+				<NoticePosY>-1.000000</NoticePosY>
+				<TownNoticePosX>-1.000000</TownNoticePosX>
+				<TownNoticePosY>-1.000000</TownNoticePosY>
+			</OpenChat>
+			<ScheduleData>
+				<IgnoreRewardAlarm>1</IgnoreRewardAlarm>
+			</ScheduleData>
+			<WorldUIOption>
+				<LastWhisper/>
+				<LastEmoticon/>
+				<UISkipResultList UIType="UI_UNIT_TYPE_NPC_ITEMGEM_TRANSFORM">0</UISkipResultList>
+				<UISkipResultList UIType="UI_UNIT_TYPE_ITEM_QUALITY_UPGRADE">0</UISkipResultList>
+			</WorldUIOption>
+			<CumulativePoint>
+				<ShowAcquireOnly>0</ShowAcquireOnly>
+			</CumulativePoint>
+			<TownInfoWorld>
+				<ShowPlayGuide>0</ShowPlayGuide>
+				<SkipDeletePlacementDialogCheckDateTime/>
+				<ShowPlayTemplateGuide>0</ShowPlayTemplateGuide>
+			</TownInfoWorld>
+			<TripodOptionExtarct>
+				<bSkipResultScreen>0</bSkipResultScreen>
+				<bAutoUseAdditive>0</bAutoUseAdditive>
+				<strSkipDialogCheckDateTime/>
+			</TripodOptionExtarct>
+			<ItemElixirEnhance>
+				<strSkipRefineDialogCheckDateTime/>
+			</ItemElixirEnhance>
+			<EventShop>
+				<bEventShopFilterCheck>0</bEventShopFilterCheck>
+			</EventShop>
+			<HotDealShop>
+				<strSkipBannerCheckDateTime/>
+			</HotDealShop>
+			<BraceletEnchant>
+				<strSkipDialogCheckDateTime/>
+				<strExtraSkipDialogCheckDateTime/>
+			</BraceletEnchant>
+			<ElixirEnhance>
+				<bRemoteEventSkip>0</bRemoteEventSkip>
+			</ElixirEnhance>
+			<Transcendence>
+				<bSkipMode>0</bSkipMode>
+			</Transcendence>
+			<IntegratedDungeon>
+				<EnableWarBoardLowLevel>1</EnableWarBoardLowLevel>
+			</IntegratedDungeon>
+			<TrophyUIRedDotData>
+				<RecentTrophyID/>
+			</TrophyUIRedDotData>
+			<Achievement/>
+			<Vehicle>
+				<bEventVehicleHighlight>0</bEventVehicleHighlight>
+			</Vehicle>
+			<ReverseRuin>
+				<RecoveryRedDot>1</RecoveryRedDot>
+				<RestRedDot>1</RestRedDot>
+			</ReverseRuin>
+			<SeasonAvatar>
+				<DoNotShowTodayDateTime/>
+				<CollectionTabOpenDateTime/>
+			</SeasonAvatar>
+			<ArkGridGemProcess>
+				<strArkGridCompleteDialogCheckDateTime/>
+				<bArkGridGemFusionCheckBox>0</bArkGridGemFusionCheckBox>
+				<strArkGridDisassemblyDialogCheckDateTime/>
+			</ArkGridGemProcess>
+			<PartyCrew/>
+		</ListGroupItem>
+	</WorldOptions>
+	<GuildMemberViewOption>
+		<CheckOnline>1</CheckOnline>
+	</GuildMemberViewOption>
+	<UIPetHighlightData/>
+	<Party>
+		<Direction>0</Direction>
+		<ScaleType>0</ScaleType>
+		<PosX>0.000000</PosX>
+		<PosY>0.297200</PosY>
+		<DragLock>1</DragLock>
+		<EmphasizeCaptainChat>1</EmphasizeCaptainChat>
+		<TroopDirection>0</TroopDirection>
+		<TroopScaleType>3</TroopScaleType>
+		<TroopPosX>0.796875</TroopPosX>
+		<TroopPosY>0.080556</TroopPosY>
+		<TroopDragLock>0</TroopDragLock>
+	</Party>
+	<WelcomeChallenge>
+		<showHighlight>1</showHighlight>
+	</WelcomeChallenge>
+	<ExpTradeGoldCharPickWindow>
+		<SaveExpTradeGoldPickCharWndNextResetTime/>
+	</ExpTradeGoldCharPickWindow>
+	<BattleField>
+		<TeamPointPosX>-1</TeamPointPosX>
+		<TeamPointPosY>-1</TeamPointPosY>
+		<HUDResourcePosX>-1</HUDResourcePosX>
+		<HUDResourcePosY>-1</HUDResourcePosY>
+	</BattleField>
+	<UILayouts/>
+	<ArcanaCardDack/>
+	<CharacterInfo>
+		<bShowEngraveExpressHighLight>1</bShowEngraveExpressHighLight>
+	</CharacterInfo>
+	<CardBook>
+		<bShowAutoUseRedDotNew>0</bShowAutoUseRedDotNew>
+	</CardBook>
+	<Music>
+		<SimpleMusicList>0</SimpleMusicList>
+	</Music>
+	<NpcFriendship>
+		<ShowUnachievedNpcFriendship>0</ShowUnachievedNpcFriendship>
+		<ShowNpcFriendshipBookmark>0</ShowNpcFriendshipBookmark>
+		<ShowNotHaveRewardItem>0</ShowNotHaveRewardItem>
+		<ShowRewardItemBookmark>0</ShowRewardItemBookmark>
+	</NpcFriendship>
+	<ArkPassive/>
+	<ArkGrid/>
+	<Concert>
+		<SimpleInfoUIPosX>0.000000</SimpleInfoUIPosX>
+		<SimpleInfoUIPosY>0.000000</SimpleInfoUIPosY>
+		<EnableAutoScroll>1</EnableAutoScroll>
+	</Concert>
+	<IntegratedPreset>
+		<ShowAvailableContents>1</ShowAvailableContents>
+	</IntegratedPreset>
+</AccountUserOption>
+
